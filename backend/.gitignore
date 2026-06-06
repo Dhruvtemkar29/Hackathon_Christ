@@ -1,0 +1,4 @@
+node_modules/
+.env          ← This line MUST be there!
+.DS_Store
+dist/
